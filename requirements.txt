@@ -1,0 +1,12 @@
+pandas
+numpy
+geopandas
+rasterio
+rasterstats
+scikit-learn
+xgboost
+matplotlib
+seaborn
+plotly
+shapely
+tqdm
